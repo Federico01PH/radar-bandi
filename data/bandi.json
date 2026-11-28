@@ -1,5 +1,33 @@
 [
   {
+    "id": "0082feef772691b31d0df5624e888c29b9332fa5fde8f6c00f7b54f1776114b7",
+    "titolo": "SWITCH amplia la propria offerta: nasce SWITCH LAB",
+    "ente": "Compagnia di San Paolo",
+    "livello": "fondazione",
+    "tipo": "notizia",
+    "corsie": [
+      "audiovisiva"
+    ],
+    "dataPubblicazione": "2026-11-27T17:02:24.000Z",
+    "dataIncerta": false,
+    "scadenza": null,
+    "importo": null,
+    "descrizioneBreve": "La Fondazione Compagnia di San Paolo rafforza il proprio impegno a favore della digital trasformation nella cultura con il lancio di una piattaforma realizzata in collaborazione con Intesa Sanpaolo Innovation Center. L’accesso alla piattaforma è gratuito e aperto alle organizzazioni culturali interessate ad approfondire i temi legati ai dati e all’intelligenza artificiale e a esplorare opportunità",
+    "requisiti": [
+      "Come si presenta: La Fondazione Compagnia di San Paolo rafforza il proprio impegno a favore della digital trasformation nella cultura con il lancio di una piattaforma realizzata in collaborazione con Intesa Sanpaolo Innovation Center."
+    ],
+    "chiPuoPartecipare": null,
+    "ammissibilita": "ignota",
+    "entePropostoId": null,
+    "motivoAmmissibilita": null,
+    "pertinenza": 3,
+    "adattoAllaSerie": false,
+    "url": "https://www.compagniadisanpaolo.it/it/news/switch-amplia-la-propria-offerta-nasce-switch-lab/",
+    "fonteId": "compagniasanpaolo",
+    "vistoIl": "2026-11-28T13:53:13.318Z",
+    "salvato": false
+  },
+  {
     "id": "75c08788b52792000108aa9a735f4b13bcad5197e5b7eb44c583e4b06472148b",
     "titolo": "Punti di sVista: promuovere una nuova cultura della salute mentale attraverso il cinema",
     "ente": "Compagnia di San Paolo",
