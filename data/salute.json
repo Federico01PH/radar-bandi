@@ -4,14 +4,6 @@
       "fonteId": "mic",
       "ok": true,
       "risultati": 6,
-      "durataMs": 1586,
-      "errore": null,
-      "quando": "2026-11-07T11:30:37.980Z"
-    },
-    {
-      "fonteId": "mic",
-      "ok": true,
-      "risultati": 6,
       "durataMs": 1889,
       "errore": null,
       "quando": "2026-11-08T11:41:39.728Z"
@@ -239,17 +231,17 @@
       "durataMs": 1989,
       "errore": null,
       "quando": "2026-11-28T13:53:13.318Z"
+    },
+    {
+      "fonteId": "mic",
+      "ok": true,
+      "risultati": 4,
+      "durataMs": 1676,
+      "errore": null,
+      "quando": "2026-11-29T13:57:29.017Z"
     }
   ],
   "infobandi": [
-    {
-      "fonteId": "infobandi",
-      "ok": true,
-      "risultati": 6,
-      "durataMs": 1120,
-      "errore": null,
-      "quando": "2026-11-07T11:30:37.980Z"
-    },
     {
       "fonteId": "infobandi",
       "ok": true,
@@ -481,17 +473,17 @@
       "durataMs": 1040,
       "errore": null,
       "quando": "2026-11-28T13:53:13.318Z"
+    },
+    {
+      "fonteId": "infobandi",
+      "ok": true,
+      "risultati": 2,
+      "durataMs": 1082,
+      "errore": null,
+      "quando": "2026-11-29T13:57:29.017Z"
     }
   ],
   "ctvbiella": [
-    {
-      "fonteId": "ctvbiella",
-      "ok": true,
-      "risultati": 2,
-      "durataMs": 1515,
-      "errore": null,
-      "quando": "2026-11-07T11:30:37.980Z"
-    },
     {
       "fonteId": "ctvbiella",
       "ok": true,
@@ -723,17 +715,17 @@
       "durataMs": 801,
       "errore": "Unexpected close tag\nLine: 92\nColumn: 7\nChar: >",
       "quando": "2026-11-28T13:53:13.318Z"
+    },
+    {
+      "fonteId": "ctvbiella",
+      "ok": false,
+      "risultati": 0,
+      "durataMs": 867,
+      "errore": "Unexpected close tag\nLine: 92\nColumn: 7\nChar: >",
+      "quando": "2026-11-29T13:57:29.017Z"
     }
   ],
   "piemonte": [
-    {
-      "fonteId": "piemonte",
-      "ok": false,
-      "risultati": 0,
-      "durataMs": 10483,
-      "errore": "fetch failed",
-      "quando": "2026-11-07T11:30:37.980Z"
-    },
     {
       "fonteId": "piemonte",
       "ok": false,
@@ -965,17 +957,17 @@
       "durataMs": 1460,
       "errore": null,
       "quando": "2026-11-28T13:53:13.318Z"
+    },
+    {
+      "fonteId": "piemonte",
+      "ok": true,
+      "risultati": 10,
+      "durataMs": 1406,
+      "errore": null,
+      "quando": "2026-11-29T13:57:29.017Z"
     }
   ],
   "crt": [
-    {
-      "fonteId": "crt",
-      "ok": true,
-      "risultati": 3,
-      "durataMs": 2760,
-      "errore": null,
-      "quando": "2026-11-07T11:30:37.980Z"
-    },
     {
       "fonteId": "crt",
       "ok": true,
@@ -1207,17 +1199,17 @@
       "durataMs": 2018,
       "errore": null,
       "quando": "2026-11-28T13:53:13.318Z"
+    },
+    {
+      "fonteId": "crt",
+      "ok": true,
+      "risultati": 4,
+      "durataMs": 1860,
+      "errore": null,
+      "quando": "2026-11-29T13:57:29.017Z"
     }
   ],
   "compagniasanpaolo": [
-    {
-      "fonteId": "compagniasanpaolo",
-      "ok": true,
-      "risultati": 5,
-      "durataMs": 3944,
-      "errore": null,
-      "quando": "2026-11-07T11:30:37.980Z"
-    },
     {
       "fonteId": "compagniasanpaolo",
       "ok": true,
@@ -1449,17 +1441,17 @@
       "durataMs": 3382,
       "errore": null,
       "quando": "2026-11-28T13:53:13.318Z"
+    },
+    {
+      "fonteId": "compagniasanpaolo",
+      "ok": true,
+      "risultati": 5,
+      "durataMs": 3873,
+      "errore": null,
+      "quando": "2026-11-29T13:57:29.017Z"
     }
   ],
   "ang": [
-    {
-      "fonteId": "ang",
-      "ok": true,
-      "risultati": 1,
-      "durataMs": 1250,
-      "errore": null,
-      "quando": "2026-11-07T11:30:37.980Z"
-    },
     {
       "fonteId": "ang",
       "ok": true,
@@ -1691,6 +1683,14 @@
       "durataMs": 1134,
       "errore": null,
       "quando": "2026-11-28T13:53:13.318Z"
+    },
+    {
+      "fonteId": "ang",
+      "ok": true,
+      "risultati": 2,
+      "durataMs": 1436,
+      "errore": null,
+      "quando": "2026-11-29T13:57:29.017Z"
     }
   ]
 }
