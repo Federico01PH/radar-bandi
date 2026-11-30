@@ -1,5 +1,33 @@
 [
   {
+    "id": "fd69d8c041da945baaac56e815439edc82e3f1c836199dfed1f5c45e48fd2688",
+    "titolo": "Tax credit sale cinematografiche – Decreti del 27 e 30 novembre 2026 per il potenziamento dell’offerta cinematografica, gli investimenti nelle sale cinematografiche e per le industrie tecniche",
+    "ente": "Ministero della Cultura",
+    "livello": "mic",
+    "tipo": "bando",
+    "corsie": [
+      "audiovisiva"
+    ],
+    "dataPubblicazione": "2026-11-30T16:36:52.000Z",
+    "dataIncerta": false,
+    "scadenza": null,
+    "importo": null,
+    "descrizioneBreve": "Con i decreti direttoriali del 27 e 30 novembre 2026 sono pubblicati gli esiti delle istruttorie effettuate sull’ammissibilità delle richieste di credito d’imposta relative agli investimenti nelle sale cinematografiche e alle industrie tecniche. Tale pubblicazione costituisce comunicazione di riconoscimento del credito d’imposta, pertanto non si procederà all’invio a mezzo PEC delle singole comuni",
+    "requisiti": [
+      "Come si presenta: Tale pubblicazione costituisce comunicazione di riconoscimento del credito d’imposta, pertanto non si procederà all’invio a mezzo PEC delle singole comunicazioni di riconoscimento."
+    ],
+    "chiPuoPartecipare": null,
+    "ammissibilita": "ignota",
+    "entePropostoId": null,
+    "motivoAmmissibilita": null,
+    "pertinenza": 8,
+    "adattoAllaSerie": false,
+    "url": "https://cinema.cultura.gov.it/avvisi/ax-credit-sale-cinematografiche-decreti-del-27-e-30-novembre-2026-per-il-potenziamento-dellofferta-cinematografica-gli-investimenti-nelle-sale-cinematografiche-e-per-le-industrie-t/",
+    "fonteId": "mic",
+    "vistoIl": "2026-11-30T18:33:19.447Z",
+    "salvato": false
+  },
+  {
     "id": "fc2c3db2d9a002914540a58ed50663dd8113c4e3159553830010086dafa4a64f",
     "titolo": "Un nuovo bando per anticipare gli effetti delle trasformazioni globali sui territori",
     "ente": "Compagnia di San Paolo",
