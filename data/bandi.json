@@ -1,5 +1,31 @@
 [
   {
+    "id": "93211c4dd80bb9264b99d65895216cbf5069545c139848f64748c51cf8317417",
+    "titolo": "Contributo 2026 per interventi di conservazione, catalogazione e digitalizzazione del patrimonio bibliografico di interesse culturale Enti privati e pubblici",
+    "ente": "Regione Piemonte",
+    "livello": "regionale",
+    "tipo": "bando",
+    "corsie": [
+      "audiovisiva"
+    ],
+    "dataPubblicazione": "2026-12-04T14:53:39.000Z",
+    "dataIncerta": false,
+    "scadenza": null,
+    "importo": null,
+    "descrizioneBreve": "Contributi e finanziamenti Esito Obiettivo prioritario dell'avviso è contribuire al sostegno degli enti pubblici e privati piemontesi che intendano realizzare interventi di conservazione, catalogazione e digitalizzazione del…",
+    "requisiti": [],
+    "chiPuoPartecipare": null,
+    "ammissibilita": "ignota",
+    "entePropostoId": null,
+    "motivoAmmissibilita": null,
+    "pertinenza": 3,
+    "adattoAllaSerie": false,
+    "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico",
+    "fonteId": "piemonte",
+    "vistoIl": "2026-10-05T12:02:34.283Z",
+    "salvato": false
+  },
+  {
     "id": "f006591657957813c63bd9d9340b762431bcd5c5e00d1b0259406c6cab6e1bee",
     "titolo": "Ristrutturazione e ammodernamento dei siti e degli impianti di produzione, macchinari e strumenti per birrifici artigianali Bando 2025",
     "ente": "Regione Piemonte",
@@ -7467,32 +7493,6 @@
     "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-promozione-libro-lettura-dei-premi-dei-concorsi-letterari",
     "fonteId": "piemonte",
     "vistoIl": "2026-09-18T20:14:17.393Z",
-    "salvato": false
-  },
-  {
-    "id": "93211c4dd80bb9264b99d65895216cbf5069545c139848f64748c51cf8317417",
-    "titolo": "Contributo 2026 per interventi di conservazione, catalogazione e digitalizzazione del patrimonio bibliografico di interesse culturale Enti privati e pubblici",
-    "ente": "Regione Piemonte",
-    "livello": "regionale",
-    "tipo": "bando",
-    "corsie": [
-      "audiovisiva"
-    ],
-    "dataPubblicazione": "2026-10-05T10:00:01.000Z",
-    "dataIncerta": false,
-    "scadenza": null,
-    "importo": null,
-    "descrizioneBreve": "Contributi e finanziamenti Scaduto Obiettivo prioritario dell'avviso è contribuire al sostegno degli enti pubblici e privati piemontesi che intendano realizzare interventi di conservazione, catalogazione e digitalizzazione del…",
-    "requisiti": [],
-    "chiPuoPartecipare": null,
-    "ammissibilita": "ignota",
-    "entePropostoId": null,
-    "motivoAmmissibilita": null,
-    "pertinenza": 3,
-    "adattoAllaSerie": false,
-    "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico",
-    "fonteId": "piemonte",
-    "vistoIl": "2026-10-05T12:02:34.283Z",
     "salvato": false
   },
   {
