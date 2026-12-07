@@ -600,7 +600,7 @@
   },
   {
     "id": "a31443a1bf6a70f802f55c31aa4a3dd7caf48a6f56f3c95a1b5f758e9a68f311",
-    "titolo": "Bando CoPower per contrastare la violenza di genere – seconda fase",
+    "titolo": "Bando CoPower per contrastare la violenza di genere – seconda scadenza",
     "ente": "CSVnet",
     "livello": "terzosettore",
     "tipo": "bando",
@@ -774,7 +774,7 @@
     "importo": null,
     "descrizioneBreve": "Con i decreti direttoriali del 27 e 30 novembre 2026 sono pubblicati gli esiti delle istruttorie effettuate sull’ammissibilità delle richieste di credito d’imposta relative agli investimenti nelle sale cinematografiche e alle industrie tecniche. Tale pubblicazione costituisce comunicazione di riconoscimento del credito d’imposta, pertanto non si procederà all’invio a mezzo PEC delle singole comuni",
     "requisiti": [
-      "Come si presenta: Tale pubblicazione costituisce comunicazione di riconoscimento del credito d’imposta, pertanto non si procederà all’invio a mezzo PEC delle singole comunicazioni di riconoscimento. […]"
+      "Come si presenta: Tale pubblicazione costituisce comunicazione di riconoscimento del credito d’imposta, pertanto non si procederà all’invio a mezzo PEC delle singole comuni"
     ],
     "chiPuoPartecipare": null,
     "ammissibilita": "ignota",
@@ -993,9 +993,7 @@
     "ente": "CSVnet",
     "livello": "terzosettore",
     "tipo": "bando",
-    "corsie": [
-      "giovani"
-    ],
+    "corsie": [],
     "dataPubblicazione": "2026-11-30T13:57:47.000Z",
     "dataIncerta": false,
     "scadenza": "2027-02-11",
@@ -1012,8 +1010,8 @@
     "ammissibilita": "ignota",
     "entePropostoId": null,
     "motivoAmmissibilita": null,
-    "pertinenza": 16,
-    "adattoAllaSerie": true,
+    "pertinenza": 0,
+    "adattoAllaSerie": false,
     "url": "https://infobandi.csvnet.it/ka1-mobilita-del-personale-nel-settore-dello-sport-3/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-del-personale-nel-settore-dello-sport-3",
     "fonteId": "infobandi",
     "vistoIl": "2026-11-30T16:34:16.524Z",
@@ -1043,8 +1041,8 @@
     "ammissibilita": "ignota",
     "entePropostoId": null,
     "motivoAmmissibilita": null,
-    "pertinenza": 28,
-    "adattoAllaSerie": true,
+    "pertinenza": 22,
+    "adattoAllaSerie": false,
     "url": "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-della-scuola-2/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-nel-settore-della-scuola-2",
     "fonteId": "infobandi",
     "vistoIl": "2026-11-30T16:34:16.524Z",
@@ -1074,8 +1072,8 @@
     "ammissibilita": "ignota",
     "entePropostoId": null,
     "motivoAmmissibilita": null,
-    "pertinenza": 16,
-    "adattoAllaSerie": true,
+    "pertinenza": 5,
+    "adattoAllaSerie": false,
     "url": "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-delleducazione-degli-adulti-5/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-nel-settore-delleducazione-degli-adulti-5",
     "fonteId": "infobandi",
     "vistoIl": "2026-11-30T16:34:16.524Z",
@@ -1157,8 +1155,8 @@
     "ammissibilita": "ignota",
     "entePropostoId": null,
     "motivoAmmissibilita": null,
-    "pertinenza": 22,
-    "adattoAllaSerie": true,
+    "pertinenza": 6,
+    "adattoAllaSerie": false,
     "url": "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-dellistruzione-e-formazione-professionale-5-2/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-nel-settore-dellistruzione-e-formazione-professionale-5-2",
     "fonteId": "infobandi",
     "vistoIl": "2026-11-30T16:34:16.524Z",
@@ -1310,7 +1308,7 @@
     "ammissibilita": "ignota",
     "entePropostoId": null,
     "motivoAmmissibilita": null,
-    "pertinenza": 32,
+    "pertinenza": 28,
     "adattoAllaSerie": false,
     "url": "https://cinema.cultura.gov.it/avvisi/tax-credit-decreti-del-27-novembre-2026-di-riconoscimento-crediti-dimposta-ed-eleggibilita-culturale/",
     "fonteId": "mic",
@@ -1404,7 +1402,7 @@
     "importo": null,
     "descrizioneBreve": "Con il Decreto Direttoriale del 30 novembre 2026 rep. 3741 si pubblica l’esito dell’istruttoria effettuata sull’ammissibilità delle richieste definitive (a consuntivo) di credito d’imposta pervenute per la produzione di videogiochi di nazionalità italiana. Tale pubblicazione costituisce comunicazione di riconoscimento del credito d’imposta, pertanto non si procederà all’invio a mezzo Pec di notifi",
     "requisiti": [
-      "Come si presenta: Tale pubblicazione costituisce comunicazione di riconoscimento del credito d’imposta, pertanto non si procederà all’invio a mezzo Pec di notifiche individuali."
+      "Come si presenta: Tale pubblicazione costituisce comunicazione di riconoscimento del credito d’imposta, pertanto non si procederà all’invio a mezzo Pec di notifi"
     ],
     "chiPuoPartecipare": null,
     "ammissibilita": "ignota",
