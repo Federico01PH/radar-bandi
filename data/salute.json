@@ -3,14 +3,6 @@
     {
       "fonteId": "mic",
       "ok": true,
-      "risultati": 3,
-      "durataMs": 1495,
-      "errore": null,
-      "quando": "2026-11-23T15:40:43.125Z"
-    },
-    {
-      "fonteId": "mic",
-      "ok": true,
       "risultati": 4,
       "durataMs": 2400,
       "errore": null,
@@ -239,17 +231,17 @@
       "durataMs": 1407,
       "errore": null,
       "quando": "2026-12-12T20:24:52.672Z"
+    },
+    {
+      "fonteId": "mic",
+      "ok": true,
+      "risultati": 1,
+      "durataMs": 1383,
+      "errore": null,
+      "quando": "2026-12-13T19:43:20.536Z"
     }
   ],
   "infobandi": [
-    {
-      "fonteId": "infobandi",
-      "ok": true,
-      "risultati": 4,
-      "durataMs": 1133,
-      "errore": null,
-      "quando": "2026-11-23T15:40:43.125Z"
-    },
     {
       "fonteId": "infobandi",
       "ok": true,
@@ -481,17 +473,17 @@
       "durataMs": 1311,
       "errore": null,
       "quando": "2026-12-12T20:24:52.672Z"
+    },
+    {
+      "fonteId": "infobandi",
+      "ok": true,
+      "risultati": 0,
+      "durataMs": 1021,
+      "errore": null,
+      "quando": "2026-12-13T19:43:20.536Z"
     }
   ],
   "ctvbiella": [
-    {
-      "fonteId": "ctvbiella",
-      "ok": true,
-      "risultati": 3,
-      "durataMs": 1265,
-      "errore": null,
-      "quando": "2026-11-23T15:40:43.125Z"
-    },
     {
       "fonteId": "ctvbiella",
       "ok": true,
@@ -723,17 +715,17 @@
       "durataMs": 1432,
       "errore": null,
       "quando": "2026-12-12T20:24:52.672Z"
+    },
+    {
+      "fonteId": "ctvbiella",
+      "ok": true,
+      "risultati": 3,
+      "durataMs": 1324,
+      "errore": null,
+      "quando": "2026-12-13T19:43:20.536Z"
     }
   ],
   "piemonte": [
-    {
-      "fonteId": "piemonte",
-      "ok": true,
-      "risultati": 10,
-      "durataMs": 1625,
-      "errore": null,
-      "quando": "2026-11-23T15:40:43.125Z"
-    },
     {
       "fonteId": "piemonte",
       "ok": true,
@@ -965,17 +957,17 @@
       "durataMs": 1767,
       "errore": null,
       "quando": "2026-12-12T20:24:52.672Z"
+    },
+    {
+      "fonteId": "piemonte",
+      "ok": true,
+      "risultati": 10,
+      "durataMs": 1095,
+      "errore": null,
+      "quando": "2026-12-13T19:43:20.536Z"
     }
   ],
   "crt": [
-    {
-      "fonteId": "crt",
-      "ok": true,
-      "risultati": 8,
-      "durataMs": 1985,
-      "errore": null,
-      "quando": "2026-11-23T15:40:43.125Z"
-    },
     {
       "fonteId": "crt",
       "ok": true,
@@ -1207,17 +1199,17 @@
       "durataMs": 2676,
       "errore": null,
       "quando": "2026-12-12T20:24:52.672Z"
+    },
+    {
+      "fonteId": "crt",
+      "ok": true,
+      "risultati": 4,
+      "durataMs": 2092,
+      "errore": null,
+      "quando": "2026-12-13T19:43:20.536Z"
     }
   ],
   "compagniasanpaolo": [
-    {
-      "fonteId": "compagniasanpaolo",
-      "ok": true,
-      "risultati": 4,
-      "durataMs": 3731,
-      "errore": null,
-      "quando": "2026-11-23T15:40:43.125Z"
-    },
     {
       "fonteId": "compagniasanpaolo",
       "ok": true,
@@ -1449,17 +1441,17 @@
       "durataMs": 3899,
       "errore": null,
       "quando": "2026-12-12T20:24:52.672Z"
+    },
+    {
+      "fonteId": "compagniasanpaolo",
+      "ok": true,
+      "risultati": 3,
+      "durataMs": 3197,
+      "errore": null,
+      "quando": "2026-12-13T19:43:20.536Z"
     }
   ],
   "ang": [
-    {
-      "fonteId": "ang",
-      "ok": true,
-      "risultati": 4,
-      "durataMs": 969,
-      "errore": null,
-      "quando": "2026-11-23T15:40:43.125Z"
-    },
     {
       "fonteId": "ang",
       "ok": true,
@@ -1691,6 +1683,14 @@
       "durataMs": 844,
       "errore": "fetch failed",
       "quando": "2026-12-12T20:24:52.672Z"
+    },
+    {
+      "fonteId": "ang",
+      "ok": true,
+      "risultati": 1,
+      "durataMs": 868,
+      "errore": null,
+      "quando": "2026-12-13T19:43:20.536Z"
     }
   ]
 }
