@@ -1,5 +1,32 @@
 [
   {
+    "id": "80071edede6322cd8ac7723a5e890cf4a5350ad17f67ad8b013e3ae78118d6bb",
+    "titolo": "Accordo in materia di coproduzione cinematografica tra il Governo della Repubblica italiana e il Governo della Repubblica di Colombia",
+    "ente": "Ministero della Cultura",
+    "livello": "mic",
+    "tipo": "bando",
+    "corsie": [
+      "audiovisiva"
+    ],
+    "dataPubblicazione": "2026-12-24T13:30:15.000Z",
+    "dataIncerta": false,
+    "scadenza": null,
+    "importo": null,
+    "descrizioneBreve": "Il Ministro degli Affari Esteri Antonio Tajani e il Ministro degli Esteri colombiano Omar Bula Escobar hanno firmato a Roma, presso la Farnesina, il 10 dicembre 2026, l’Accordo bilaterale di coproduzione cinematografica tra Italia e Colombia. L’Intesa rappresenta un importante passo per rafforzare la presenza dell’Italia in Sud America e sviluppare la cooperazione cinematografica con […]",
+    "requisiti": [],
+    "chiPuoPartecipare": null,
+    "ammissibilita": "ignota",
+    "entePropostoId": null,
+    "motivoAmmissibilita": null,
+    "pertinenza": 8,
+    "adattoAllaSerie": true,
+    "url": "https://cinema.cultura.gov.it/avvisi/accordo-in-materia-di-coproduzione-cinematografica-tra-il-governo-della-repubblica-italiana-e-il-governo-della-repubblica-di-colombia/",
+    "fonteId": "mic",
+    "vistoIl": "2026-12-25T11:55:55.300Z",
+    "salvato": false,
+    "approfonditoIl": "2026-12-25T11:55:55.300Z"
+  },
+  {
     "id": "2a23dce1028c5aa2422ea45f8f8ef2c2577ce0764510bae3d2a36f24f0d52909",
     "titolo": "Contributi per la promozione e la commercializzazione dei prodotti turistici regionali - art. 21 della l.r. n. 14/2016 - rivolto alle ATL annualità 2026",
     "ente": "Regione Piemonte",
@@ -268,6 +295,32 @@
     "url": "https://cinema.cultura.gov.it/avvisi/bando-di-sviluppo-e-produzione-italia-francia-2026-ii-sessione-esito-e-graduatoria-completa/",
     "fonteId": "mic",
     "vistoIl": "2026-12-24T12:07:46.049Z",
+    "salvato": false
+  },
+  {
+    "id": "4b93ef95e7c957c8985d58759e3e5738e37dbaea5ff4d1dd6098bbbc9964ef42",
+    "titolo": "Online gli esiti di valutazione delle richieste di finanziamento per Erasmus+|Gioventù KA152 e KA153 (scadenza 1° ottobre 2026) e Corpo Europeo di Solidarietà ESC30 (scadenza 1° ottobre 2026)",
+    "ente": "Agenzia Nazionale Giovani",
+    "livello": "statale",
+    "tipo": "bando",
+    "corsie": [
+      "giovani"
+    ],
+    "dataPubblicazione": "2026-12-23T16:20:05.000Z",
+    "dataIncerta": false,
+    "scadenza": null,
+    "importo": null,
+    "descrizioneBreve": "In data 21 dicembre 2026, il Consiglio d’Amministrazione dell’Agenzia Italiana per la Gioventù ha approvato con proprie delibere: Con riferimento all’Azione KA152 – Scambi di giovani – l’Agenzia Italiana per la Gioventù ha deciso di finanziare 127 progetti su 550 candidati, con un impegno complessivo di € 4.660.383,00. La graduatoria include 147 progetti risultati idonei […]",
+    "requisiti": [],
+    "chiPuoPartecipare": null,
+    "ammissibilita": "ignota",
+    "entePropostoId": null,
+    "motivoAmmissibilita": null,
+    "pertinenza": 8,
+    "adattoAllaSerie": false,
+    "url": "https://agenziagioventu.gov.it/esiti-di-valutazione-erasmus-ka152-e-ka153-scadenza-01-10-2026-ed-esc30-scadenza-01-10-2026/",
+    "fonteId": "ang",
+    "vistoIl": "2026-12-25T11:55:55.300Z",
     "salvato": false
   },
   {
